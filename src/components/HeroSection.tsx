@@ -99,7 +99,7 @@ const HeroSection = ({ onNavigate }: HeroSectionProps) => {
               <MapPin className="w-4 h-4 md:w-6 md:h-6" />
               <span className="font-bold text-base md:text-xl">PUEBLA</span>
               <span className="mx-2 opacity-50">|</span>
-              <span className="font-bold text-base md:text-xl uppercase tracking-wider">FEBRUARY 13, 2026</span>
+              <span className="font-bold text-base md:text-xl uppercase tracking-wider">MARCH 13, 2026</span>
             </div>
           </div>
 
