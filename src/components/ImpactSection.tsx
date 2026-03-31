@@ -25,7 +25,7 @@ const ImpactSection = () => {
     {
       goal: "Execute according to calendar",
       target: "✓",
-      achievement: "February 13, 2026",
+      achievement: "March 13, 2026",
       status: "complete",
     },
     {
